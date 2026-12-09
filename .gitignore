@@ -1,0 +1,31 @@
+# Raw datasets
+data/raw/
+data/metadata/
+
+# Large data files
+*.csv
+*.parquet
+*.zip
+*.xlsx
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credentials and secrets
+.env
+.env.*
+.databrickscfg
+*.pem
+*.key
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
