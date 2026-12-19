@@ -448,7 +448,7 @@ The lakehouse implementation has been validated through actual Databricks notebo
 - Persistent operational monitoring datasets
 - Automated CI/CD validation
 - Cloud-native deployment and infrastructure automation
-- - Power BI dashboard integration using validated analytical SQL views
+-  Power BI dashboard integration using validated analytical SQL views
 
 ## Author
 
