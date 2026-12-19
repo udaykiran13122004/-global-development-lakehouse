@@ -65,7 +65,7 @@ flowchart TD
     G4 --> M
 
     M --> I["SQL Serving Layer - 5 Analytical Views"]
-    I --> J["Power BI Dashboard"]
+    I --> J["Power BI - Future Integration"]
 
     classDef source fill:#17476d,stroke:#2563eb,color:#fff
     classDef bronze fill:#95552b,stroke:#b87333,color:#fff
@@ -136,7 +136,7 @@ flowchart TD
 | Silver | Cleansing, standardization and validation |
 | Gold | Dimensional modeling and business marts |
 | Serving | Analytical SQL views and business KPIs |
-| Consumption | Power BI visualization |
+| Consumption | Analytical SQL queries and validated serving views |
 | Incremental Processing | New and revised record handling |
 | Orchestration | Execution control and retry management |
 | Monitoring | Audit analysis, quality gates and regression testing |
